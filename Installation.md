@@ -1,4 +1,7 @@
 
+### Requirements:
+A system with Ubuntu 20.04 and ROS Noetic installed. 
+
 ### Steps:
 
 1. Install dependencies: ROS1_lifefycle and behaviorTree_cpp
