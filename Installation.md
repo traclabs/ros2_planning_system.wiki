@@ -3,11 +3,13 @@ In your workspace, install this backport and its dependency
 
 
 
-`cd ${HOME}/ros/astrobee/src`
-`git clone git@github.com:traclabs/ros1_lifecycle.git`
-`cd ros1_lifecycle`
-`git checkout noetic-devel`
-`cd ..`
+```
+cd ${HOME}/ros/astrobee/src
+git clone git@github.com:traclabs/ros1_lifecycle.git
+cd ros1_lifecycle
+git checkout noetic-devel
+cd ..
+```
 
 `git clone git@github.com:traclabs/BehaviorTree.CPP behaviortree_cpp`
 `cd behaviortree_cpp`
