@@ -26,7 +26,7 @@
    cd ..
    ```
 
-#. Compile:
+3. Compile:
 
    ```
    catkin build
