@@ -32,5 +32,6 @@ A system with Ubuntu 20.04 and ROS Noetic installed.
 3. Compile:
 
    ```
+   cd ${HOME}/ros/astrobee   
    catkin build
    ```
