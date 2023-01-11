@@ -1,4 +1,7 @@
 
+
+### Step 1:
+
 Install dependencies: ROS1_lifefycle and behaviorTree_cpp
 
 ```
@@ -14,8 +17,9 @@ cd behaviortree_cpp
 git checkout master
 cd ..
 ```
+### Step 2:
 
-Install package:
+Install the PlanSys2 backport package:
 
 ```
 git clone git@github.com:traclabs/ros2_planning_system.git
@@ -24,7 +28,9 @@ git checkout behaviortree_cpp
 cd ..
 ```
 
-Build:
+### Build:
+
+Compile:
 
 ```
 catkin build
