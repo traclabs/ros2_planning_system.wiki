@@ -1,7 +1,7 @@
 
 ### Steps:
 
-#. Install dependencies: ROS1_lifefycle and behaviorTree_cpp
+1. Install dependencies: ROS1_lifefycle and behaviorTree_cpp
 
    ```
    cd ${HOME}/ros/astrobee/src
