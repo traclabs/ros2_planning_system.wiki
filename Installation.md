@@ -17,7 +17,7 @@
    cd ..
    ```
 
-#. Install the PlanSys2 backport package:
+2. Install the PlanSys2 backport package:
 
    ```
    git clone git@github.com:traclabs/ros2_planning_system.git
