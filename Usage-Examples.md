@@ -1,0 +1,1 @@
+The package [ros2_planning_system_examples](https://github.com/traclabs/ros2_planning_system_examples) contains a few examples of using this backported library with ROS1  and Astrobee. Checkout that package's [wiki](https://github.com/traclabs/ros2_planning_system_examples/wiki) for instructions on how to run the examples available.
