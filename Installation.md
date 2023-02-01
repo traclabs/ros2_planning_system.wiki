@@ -14,7 +14,7 @@ A system with Ubuntu 20.04 and ROS Noetic installed.
    cd ..
    ```
    ```
-   git clone git@github.com:traclabs/BehaviorTree.CPP behaviortree_cpp
+   git clone git@github.com:BehaviorTree/BehaviorTree.CPP behaviortree_cpp
    cd behaviortree_cpp
    git checkout master
    cd ..
